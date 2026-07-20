@@ -1,7 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&display=swap');
 *{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: "Inter", sans-serif;
 }
 body{
  background: linear-gradient(135deg, #726885, #14524f);
@@ -17,9 +19,78 @@ body{
     max-width: 450px;
     padding: 20px 12px;
     border-radius: 6px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-direction: column;
     box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+}
+h1{
+    text-align: center;
+    margin-bottom: 18px;
+
+}
+.group{
+    display: flex;
+    width: 100%;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+.group input{
+    flex: 1;
+    padding: 12px;
+    font-size: 16px;
+    border: none;
+    outline: none;
+    border-radius: 6px;
+}
+.group button{
+     padding: 12px 20px;
+    border: none;
+    outline: none;
+    font-size: 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: #e67e22;
+    color: white;
+}
+ul li{
+    cursor: pointer;
+    
+    list-style: none;
+    user-select: none;
+    font-size: 16px;
+    padding: 16px 8px 12px 40px;
+    position: relative;
+}
+ul li span{
+    position: absolute;
+    right: 0;
+    top: 12px;
+    width: 30px;
+    height: 30px;
+    color: #979393;
+    font-size: 20px;
+    text-align: center;
+    transition: all 0.1s;
+}
+ul li span:hover{
+    background-color: #707070;
+    border-radius: 50%;
+    color: #e7e6e4;
+}
+ul li::before{
+    content: '';
+    position: absolute;
+    width: 28px;
+    height: 28px;
+    left: 0;
+    top: 12px;
+    border-radius: 50%;
+    background-image: url('/images/unchecked.png');
+    background-position: center;
+    background-size: cover;
+}
+ul li.checked{
+    color: #918f8f;
+    text-decoration: line-through;
+}
+ul li.checked::before{
+    background-image: url('/images/checked.png');
 }
